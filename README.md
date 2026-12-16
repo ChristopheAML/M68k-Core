@@ -1,2 +1,2 @@
-# M68k-Core
-Repositório para o projeto de núcleo do motorola 68000
+# Anga M68k-Core
+Anga é projeto do core do processo Motorola 68000.
